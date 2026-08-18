@@ -1,0 +1,6 @@
+{
+  "name": "JClinic - Clinic Management & EMR System",
+  "description": "Production-grade Clinic Management & Electronic Medical Record System tailored for clinics and medical centers in Jordan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
